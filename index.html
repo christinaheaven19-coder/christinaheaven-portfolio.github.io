@@ -72,9 +72,33 @@
             
             <div class="room-container">
 
-                <spline-viewer class="room"
-                    url="https://prod.spline.design/mzxCcj0C48T1CYSF/scene.splinecode">
-                </spline-viewer>
+                <div class="room-wrapper">
+
+                    <img src="room-preview.png"
+                        class="room-preview"
+                        id="room-preview"
+                        alt="3D room preview">
+
+                    <spline-viewer
+                        class="room"
+                        id="spline-room"
+                        url="https://prod.spline.design/mzxCcj0C48T1CYSF/scene.splinecode"
+                        loading="eager">
+                    </spline-viewer>
+
+                    <script>
+                        const splineRoom = document.getElementById("spline-room");
+                        const roomPreview = document.getElementById("room-preview");
+
+                        splineRoom.addEventListener("load-complete", () => {
+
+                            setTimeout(() => {
+                                roomPreview.classList.add("loaded");
+                            }, 2000);
+
+                        });
+                    </script>
+                </div>
 
                 <div class="room-label">
                     <span class="room-title">✧ Explore my little world</span>

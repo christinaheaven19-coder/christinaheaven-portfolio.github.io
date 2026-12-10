@@ -211,6 +211,32 @@ a {
     color: #9D97B8;
     font-size: 0.9rem;
 }
+
+.room-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.room-preview {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    z-index: 2;
+    pointer-events: none;
+    transform: scale(1.15);
+    transition: opacity 0.5s ease;
+}
+
+.room-preview.loaded {
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.5s ease, visibility 0s 0.5s;
+}
+
+
  /* Arrow to scroll*/
 .scroll-explore {
     position: static;
