@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title> Christina Heaven Portfolio </title>
+    
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Iosevka+Charon+Mono&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+    
+    <header>
+        <a href="index.html" class="logo">CH.</a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#projects">Projects</a>
+            <a href="#aboutme">About Me</a>
+        </nav>
+    </header>
+
+<!--Home Section-->
+    <section id="home">
+        <div class ="header">
+            <div class="intro-content">
+                <h1>
+                <span class="role">SOFTWARE ENGINEERING STUDENT</span>
+                <br>Hello World!<br>
+                <span class="name">I'm Christina <br> Heaven</span>
+                <span class="cursor">|</span>
+            </h1>
+
+                <p class="description">
+                    I'm a Software Engineering student at the University of
+                    Ottawa with an interest in software development, interactive
+                    design and technology. I enjoy combining creativity with
+                    programming to build engaging and functional digital
+                    experiences.
+                </p>
+
+                <div class="home-buttons">
+                    <a href="#projects" class="view-projects">
+                        View Projects ↗
+                    </a>
+
+                    <a href="resume.pdf" target="_blank" class="resume-button">
+                        My Résumé
+                    </a>
+                </div>
+
+                <a href="https://www.linkedin.com/in/christina-a-heaven" target="_blank" rel="noopener noreferrer">
+                    <img src="icons/linkedin.svg" alt="LinkedIn Link" class="linkedIn-icon">
+                </a>
+
+                <a href="https://github.com/christinaheaven19-coder" target="_blank" rel="noopener noreferrer">
+                    <img src="icons/github.svg" alt="GitHub Link" class="github-icon">
+                </a>
+                
+                <a href="mailto:cheav025@uottawa.ca" target="_blank" rel="noopener noreferrer">
+                    <img src="icons/mail.svg" alt="Email Link" class="email-icon">
+                </a>
+            </div>
+
+            <script type="module" src="https://cdn.spline.design/@splinetool/viewer@2.0.236/build/spline-viewer.webgpu.js"></script>
+            
+            <div class="room-container">
+
+                <spline-viewer class="room"
+                    url="https://prod.spline.design/mzxCcj0C48T1CYSF/scene.splinecode">
+                </spline-viewer>
+
+                <div class="room-label">
+                    <span class="room-title">✧ Explore my little world</span>
+                    <br>
+                    <span class="room-instructions">Click and drag to interact</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <a href="#projects" class="scroll-explore">
+            <span class="arrow">▽</span>
+            <br> Scroll to Explore
+        </a>
+
+    </section>
+
+<!--Projects Section-->
+    <section id="projects">
+        <div class="section-heading">
+            <span>01 / MY WORK</span>
+            <h2>Selected Projects.</h2>
+            <p>A collection of projects that combine programming,
+            creativity and technology.</p>
+        </div>
+
+    <!-- Project 1 -->
+    <div class="project-card">
+
+        <div class="project-info">
+
+            <span class="project-type">
+                01 / Web Development
+            </span>
+
+            <h2 class="project-title">CubeExpress</h2>
+
+                <p class="project-description">
+                    An interactive product website showcasing a futuristic
+                    transportation concept. I designed and developed the
+                    homepage, combining responsive web design with
+                    interactive 3D elements.
+                </p>
+
+            <div class="technologies">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Spline</span>
+                <span>GitHub</span>
+            </div>
+
+
+            <div class="button">
+                <button class="project-button" id="cube-button">
+                    View Project ↗
+                </button>
+            </div>
+
+        </div>
+
+        <div class="project-preview">
+            <div class="browser-bar">
+                <span class="red"></span>
+                <span class="yellow"></span>
+                <span class="green"></span>
+            </div>
+
+            <img src="CubeEspress.png" alt="CubeExpress Website">
+        </div>
+
+    </div>
+
+    <!-- Project 2 -->
+    <div class="project-card">
+
+        <div class="project-info">
+
+            <span class="project-type">
+                02 / Game Development
+            </span>
+
+            <h2 class="project-title">Jones Junction</h2>
+
+            <p class="project-description">
+                A 2D role-playing game developed using Java,
+                featuring pixel-art environments, character movement,
+                tile-based maps and collision detection.
+                This project combines game programming with
+                creative design.
+            </p>
+
+            <div class="technologies">
+                <span>Java</span>
+                <span>Eclipse</span>
+                <span>GitHub</span>
+                <span>Java 2D API</span>
+                <span>Sprite Sheets</span>
+            </div>
+
+            <div class="button">
+                <button class="project-button" id="jones-button">
+                    View Game ↗
+                </button>
+            </div>
+
+        </div>
+
+        <div class="project-preview">
+
+            <div class="browser-bar">
+                <span class="red"></span>
+                <span class="yellow"></span>
+                <span class="green"></span>
+            </div>
+
+            <div class="game-slideshow">
+
+                <div class="game-slides">
+
+                    <img src="Jones Junction.png"
+                        alt="Main Menu">
+
+                    <img src="Game Play.png"
+                        alt="Normal Gameplay">
+
+                    <img src="Characters.png"
+                        alt="Game Characters">
+
+                    <img src="Different Levels.png"
+                        alt="Different Levels">
+
+                </div>
+
+                <button class="prev-slide" onclick="changeSlide(-1)">
+                    ❮
+                </button>
+
+                <button class="next-slide" onclick="changeSlide(1)">
+                    ❯
+                </button>
+
+            </div>
+
+            <div id="game-caption">Main Menu</div>
+
+        </div>
+
+    </div>
+
+    <!-- Project 3 -->
+    <div class="project-card">
+
+        <div class="project-info">
+
+            <span class="project-type">
+                03 / Robotics & Embedded Systems
+            </span>
+
+            <h2 class="project-title">Embedded Systems Projects</h2>
+
+            <p class="project-description">
+                A collection of robotics projects developed using
+                Arduino and C++. These projects combine hardware
+                and software through circuit design, motor control
+                and microcontroller programming.
+            </p>
+
+            <div class="technologies">
+                <span>Arduino</span>
+                <span>C++</span>
+                <span>Arduino IDE</span>
+                <span>Digital I/O</span>
+                <span>Breadboarding</span>
+                <span>Robotics</span>
+            </div>
+
+        </div>
+
+        <div class="project-preview">
+
+            <div class="browser-bar">
+                <span class="red"></span>
+                <span class="yellow"></span>
+                <span class="green"></span>
+            </div>
+
+            <div class="arduino-video">
+                <iframe
+                    src="https://player.vimeo.com/video/1253766041"
+                    allow="autoplay; fullscreen; picture-in-picture"
+                    title="Arduino Robot Demonstration"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    </section>
+
+<!-- About Me Section -->
+<section id="aboutme">
+
+    <div class="section-heading">
+        <span>02 / GET TO KNOW ME</span>
+        <h2>Behind the Screen.</h2>
+    </div>
+
+    <div class="about-container">
+
+        <div class="about-info">
+
+            <h2>A developer with a creative side.</h2>
+
+            <p>
+                I'm Christina, a Software Engineering student
+                who loves bringing ideas to life through
+                technology and design.
+            </p>
+
+            <p>
+                When I'm not coding, you'll find me dancing,
+                exploring photography or working on
+                something creative.
+            </p>
+
+            <!-- Personal Information -->
+            <div class="personal-info">
+
+                <span>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Ottawa, Canada
+                </span>
+
+                <span>
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    uOttawa
+                </span>
+
+                <span>
+                    <i class="fa-solid fa-briefcase"></i>
+                    CO-OP Student
+                </span>
+
+            </div>
+
+            <a href="resume.pdf" target="_blank"
+                rel="noopener noreferrer" class="about-resume">
+                My Résumé ↗
+            </a>
+
+        </div>
+
+        <!-- Code Window -->
+        <div class="about-code">
+
+            <div class="browser-bar">
+                <span class="red"></span>
+                <span class="yellow"></span>
+                <span class="green"></span>
+                <span class="code-filename">aboutMe.js</span>
+            </div>
+
+            <div class="code-content">
+                <div><span class="line-number">1</span><span class="keyword">const</span> christina = {</div>
+                <div><span class="line-number">2</span>  <span class="property">role:</span> <span class="string">"Developer"</span>,</div>
+                <div><span class="line-number">3</span>  <span class="property">studying:</span> <span class="string">"Software Engineering"</span>,</div>
+                <div><span class="line-number">4</span>  <span class="property">interests:</span> [</div>
+                <div><span class="line-number">5</span>    <span class="string">"Design", "Dance",</span></div>
+                <div><span class="line-number">6</span>    <span class="string">"Photography", "Tech"</span></div>
+                <div><span class="line-number">7</span>  ],</div>
+                <div><span class="line-number">8</span>  <span class="property">learning:</span> <span class="boolean">true</span></div>
+                <div><span class="line-number">9</span>};</div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Keep your Toolkit and Education here -->
+        <!--Toolkit-->
+        <h2 class="about-heading">My Technical Toolkit.</h2>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <h3>Programming Languages</h3>
+
+                <div class="technologies">
+                    <span>Java</span>
+                    <span>Python</span>
+                    <span>C++</span>
+                    <span>JavaScript</span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <h3>Web Development</h3>
+
+                <div class="technologies">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>Responsive Design</span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <h3>Design & Creativity</h3>
+
+                <div class="technologies">
+                    <span>Figma</span>
+                    <span>Spline</span>
+                    <span>Illustrator</span>
+                    <span>Canva</span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <h3>Developer Tools</h3>
+
+                <div class="technologies">
+                    <span>Git</span>
+                    <span>GitHub</span>
+                    <span>VS Code</span>
+                    <span>Eclipse</span>
+                    <span>Arduino IDE</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!--Education-->
+        <h2 class="about-heading">Education.</h2>
+
+        <div class="education-card">
+
+            <div class="education-info">
+
+                <span class="education-date">2026 — Present</span>
+
+                <h2>University of Ottawa</h2>
+
+                <p>Bachelor of Applied Science in Software Engineering</p>
+
+                <div class="technologies">
+                    <span>CO-OP</span>
+                    <span>Undergraduate</span>
+                </div>
+
+            </div>
+
+            <i class="fa-solid fa-graduation-cap education-icon"
+            aria-hidden="true"></i>
+
+        </div>
+    </section>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
